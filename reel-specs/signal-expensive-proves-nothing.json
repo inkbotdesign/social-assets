@@ -1,0 +1,36 @@
+{
+ "slug": "signal-expensive-proves-nothing",
+ "theme": "blue",
+ "source": "signalling-theory",
+ "test": {
+  "pair": "signal-expensive-proves-nothing",
+  "version": "A",
+  "hook_style": "contrarian"
+ },
+ "beats": [
+  {
+   "text": "An expensive identity [proves nothing] about your firm."
+  },
+  {
+   "text": "Any firm can pay for one. So buyers learn nothing."
+  },
+  {
+   "kicker": "The real test",
+   "text": "Is the signal [cheap for experts] and costly for imitators?"
+  },
+  {
+   "text": "Precise, defensible analysis is hard to fake without the expertise."
+  },
+  {
+   "text": "If every rival sends the same cue, [you all look alike]."
+  },
+  {
+   "text": "Pick one signal a weaker rival [can't copy cheaply]."
+  }
+ ],
+ "end": {
+  "title": "Signal evidence, not polish.",
+  "lede": "Full guide: link in bio",
+  "url": "inkbotdesign.com/links"
+ }
+}

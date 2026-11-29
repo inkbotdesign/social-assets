@@ -1,0 +1,37 @@
+{
+ "slug": "signal-what-buyers-learn",
+ "theme": "blue",
+ "source": "signalling-theory",
+ "test": {
+  "pair": "signal-expensive-proves-nothing",
+  "version": "B",
+  "hook_style": "question"
+ },
+ "beats": [
+  {
+   "text": "What does your rebrand [actually tell] a buyer about you?"
+  },
+  {
+   "text": "If rivals can buy the same look, [very little]."
+  },
+  {
+   "kicker": "Name the quality",
+   "text": "Cross-border tax expertise. Not just [quality]."
+  },
+  {
+   "kicker": "Name the receiver",
+   "text": "Procurement, a managing partner, a founder or a referrer?"
+  },
+  {
+   "text": "Then ask: could a weaker firm [copy this cheaply]?"
+  },
+  {
+   "text": "A common badge stays visible and [says very little]."
+  }
+ ],
+ "end": {
+  "title": "Choose signals buyers can't misread.",
+  "lede": "Full guide: link in bio",
+  "url": "inkbotdesign.com/links"
+ }
+}

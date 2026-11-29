@@ -1,0 +1,36 @@
+{
+ "slug": "winloss-only-losses",
+ "theme": "dark",
+ "source": "win-loss-analysis",
+ "test": {
+  "pair": "winloss-internal-team",
+  "version": "B",
+  "hook_style": "mistake"
+ },
+ "beats": [
+  {
+   "text": "Mistake: only interviewing the clients who [said no]."
+  },
+  {
+   "text": "Your wins show which strengths [are worth keeping]."
+  },
+  {
+   "text": "One buyer traded scope for [direct principal access]."
+  },
+  {
+   "text": "Your sales report would have filed that under price."
+  },
+  {
+   "kicker": "Before the brief",
+   "text": "Name the alternative you [actually compete against]."
+  },
+  {
+   "text": "Then decide what has to change. [Then brief it.]"
+  }
+ ],
+ "end": {
+  "title": "Study wins and losses before rebranding.",
+  "lede": "Full guide: link in bio",
+  "url": "inkbotdesign.com/links"
+ }
+}

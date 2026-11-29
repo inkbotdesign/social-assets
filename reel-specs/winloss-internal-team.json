@@ -1,0 +1,36 @@
+{
+ "slug": "winloss-internal-team",
+ "theme": "dark",
+ "source": "win-loss-analysis",
+ "test": {
+  "pair": "winloss-internal-team",
+  "version": "A",
+  "hook_style": "scenario"
+ },
+ "beats": [
+  {
+   "text": "You lost the pitch. The buyer [chose an internal team]."
+  },
+  {
+   "text": "Your sales note won't tell you why. [The buyer will.]"
+  },
+  {
+   "kicker": "Ask them",
+   "text": "What made appointing us feel like [the bigger commitment]?"
+  },
+  {
+   "text": "A managing partner weighs risk. An operations director, [capacity]."
+  },
+  {
+   "text": "Each alternative they chose is a [different positioning problem]."
+  },
+  {
+   "text": "Fix that before you brief [a new logo]."
+  }
+ ],
+ "end": {
+  "title": "Interview the buyer before the designer.",
+  "lede": "Full guide: link in bio",
+  "url": "inkbotdesign.com/links"
+ }
+}

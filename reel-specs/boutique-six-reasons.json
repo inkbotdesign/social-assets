@@ -1,0 +1,36 @@
+{
+ "slug": "boutique-six-reasons",
+ "theme": "dark",
+ "source": "boutique-law-firm-rebranding",
+ "test": {
+  "pair": "boutique-not-big-firm",
+  "version": "B",
+  "hook_style": "number"
+ },
+ "beats": [
+  {
+   "text": "[Six reasons] a boutique law firm should rebrand. Style isn't one."
+  },
+  {
+   "text": "A changed practice focus. [New target clients.]"
+  },
+  {
+   "text": "A merger. A succession event. [A partner departure.]"
+  },
+  {
+   "text": "Or being known for [work you no longer want]."
+  },
+  {
+   "kicker": "Quick test",
+   "text": "Ask partners separately to describe the [ideal client]."
+  },
+  {
+   "text": "If the answers differ, the problem is [probably strategic]."
+  }
+ ],
+ "end": {
+  "title": "Rebrand for a business reason.",
+  "lede": "Full guide: link in bio",
+  "url": "inkbotdesign.com/links"
+ }
+}

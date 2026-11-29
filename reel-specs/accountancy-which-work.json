@@ -1,0 +1,36 @@
+{
+ "slug": "accountancy-which-work",
+ "theme": "blue",
+ "source": "accounting-firm-branding-strategy",
+ "test": {
+  "pair": "accountancy-which-work",
+  "version": "A",
+  "hook_style": "question"
+ },
+ "beats": [
+  {
+   "text": "Which work do your partners [actually want more of]?"
+  },
+  {
+   "text": "Answer that before anyone mentions [colours or logos]."
+  },
+  {
+   "text": "Virtual FD services? Corporate tax? Sale and succession advice?"
+  },
+  {
+   "kicker": "Then the client",
+   "text": "Business stage, sector, complexity and [who decides]."
+  },
+  {
+   "text": "Judge the brand by [the work you win], not form fills."
+  },
+  {
+   "text": "Track qualified enquiries, proposal conversion and [engagement mix]."
+  }
+ ],
+ "end": {
+  "title": "Start with the clients you want.",
+  "lede": "Full guide: link in bio",
+  "url": "inkbotdesign.com/links"
+ }
+}

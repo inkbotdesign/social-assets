@@ -1,0 +1,37 @@
+{
+ "slug": "boutique-not-big-firm",
+ "theme": "dark",
+ "source": "boutique-law-firm-rebranding",
+ "test": {
+  "pair": "boutique-not-big-firm",
+  "version": "A",
+  "hook_style": "mistake"
+ },
+ "beats": [
+  {
+   "text": "Mistake: rebranding your boutique to look like [a big firm]."
+  },
+  {
+   "text": "A boutique's edge is focus, [senior attention] and speed of judgment."
+  },
+  {
+   "text": "Position around client problems, [not practice labels]."
+  },
+  {
+   "kicker": "Not this",
+   "text": "\"A provider of employment law advice.\""
+  },
+  {
+   "kicker": "This",
+   "text": "Helping founder-led tech firms with [sensitive people issues]."
+  },
+  {
+   "text": "Keep star partners inside [one firm system]."
+  }
+ ],
+ "end": {
+  "title": "Rebrand around your edge, not their size.",
+  "lede": "Full guide: link in bio",
+  "url": "inkbotdesign.com/links"
+ }
+}

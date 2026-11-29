@@ -1,0 +1,36 @@
+{
+ "slug": "fscost-quote-not-budget",
+ "theme": "dark",
+ "source": "financial-services-branding-cost",
+ "test": {
+  "pair": "fscost-12k-to-35k",
+  "version": "B",
+  "hook_style": "contrarian"
+ },
+ "beats": [
+  {
+   "text": "Your rebrand quote [isn't your rebrand budget]."
+  },
+  {
+   "text": "Trademark clearance. Domain migration. Hosting and licences."
+  },
+  {
+   "text": "Photography, content migration and [your own staff time]."
+  },
+  {
+   "kicker": "In financial services",
+   "text": "Compliance review rounds cost money too."
+  },
+  {
+   "text": "Agree who approves and [how many rounds] are funded."
+  },
+  {
+   "text": "Ask what late changes cost [before you sign]."
+  }
+ ],
+ "end": {
+  "title": "Price the rollout, not just the design.",
+  "lede": "Full guide: link in bio",
+  "url": "inkbotdesign.com/links"
+ }
+}

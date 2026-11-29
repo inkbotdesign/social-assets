@@ -1,0 +1,36 @@
+{
+ "slug": "fscost-12k-to-35k",
+ "theme": "blue",
+ "source": "financial-services-branding-cost",
+ "test": {
+  "pair": "fscost-12k-to-35k",
+  "version": "A",
+  "hook_style": "number"
+ },
+ "beats": [
+  {
+   "text": "A [£12,000] branding fee can become a £35,000 programme."
+  },
+  {
+   "text": "Strategy and identity first. Then a website and content."
+  },
+  {
+   "text": "That adds £15,000 to £30,000 in the guide's example."
+  },
+  {
+   "text": "Add templates and rollout, and the usable cost [nears £35,000]."
+  },
+  {
+   "text": "The logo is rarely the [largest operational challenge]."
+  },
+  {
+   "kicker": "So budget",
+   "text": "By workstream, [not one headline fee]."
+  }
+ ],
+ "end": {
+  "title": "Budget for the change, not the logo.",
+  "lede": "Illustrative example. Full guide: link in bio",
+  "url": "inkbotdesign.com/links"
+ }
+}
