@@ -1,0 +1,15 @@
+{
+ "slug": "geo-buying-seo-twice",
+ "theme": "blue",
+ "source": "geo-vs-seo",
+ "test": {"pair": "geo-58-percent-ai-first", "version": "B", "hook_style": "mistake"},
+ "beats": [
+  {"text": "The mistake: paying for [the same SEO work twice]."},
+  {"text": "Crawl checks and metadata edits, [relabelled as GEO]."},
+  {"kicker": "Ask the agency", "text": "Which of these tasks [are already covered]?"},
+  {"text": "What will you control, and what can you [only observe]?"},
+  {"text": "Walk away from [guaranteed AI recommendations]."},
+  {"text": "Compare one service page with [one AI answer] first."}
+ ],
+ "end": {"title": "Pay for the gap, not the label.", "lede": "Full guide: link in bio", "url": "inkbotdesign.com/links"}
+}

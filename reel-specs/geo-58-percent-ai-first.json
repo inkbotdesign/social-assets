@@ -1,0 +1,15 @@
+{
+ "slug": "geo-58-percent-ai-first",
+ "theme": "dark",
+ "source": "geo-vs-seo",
+ "test": {"pair": "geo-58-percent-ai-first", "version": "A", "hook_style": "number"},
+ "beats": [
+  {"text": "58% of surveyed buyers start supplier research [on AI platforms]."},
+  {"text": "So agencies now sell you [a GEO retainer]."},
+  {"kicker": "Check first", "text": "How much of it is [your existing SEO], renamed?"},
+  {"text": "Rankings can't show whether AI [describes you accurately]."},
+  {"text": "A citation is not [a recommendation]. Neither is an enquiry."},
+  {"text": "Fund the gap you can prove, [not the acronym]."}
+ ],
+ "end": {"title": "Don't buy the same work twice.", "lede": "Full guide: link in bio", "url": "inkbotdesign.com/links"}
+}

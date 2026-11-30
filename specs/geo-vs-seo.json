@@ -1,0 +1,14 @@
+{
+ "slug": "geo-vs-seo",
+ "url": "https://inkbotdesign.com/geo-vs-seo/",
+ "cover": "blue",
+ "slides": [
+  {"type": "cover", "kicker": "GEO vs SEO", "title": "A new acronym is [not a deliverable].", "lede": "Before you fund a GEO retainer, check which visibility problem your SEO already solves, and which one it can't."},
+  {"type": "stat", "kicker": "Why it matters", "title": "Buyers are [starting with AI]", "stat": "58%", "text": "of surveyed professional services buyers begin supplier research directly on generative AI platforms. That is surveyed buyers, not the whole UK market.", "source": "VML, The Future Buyer: Professional Services Report 2026"},
+  {"type": "compare", "kicker": "Two different jobs", "title": "Being found is not [being described accurately]", "cards": [{"label": "SEO", "text": "Organic search visibility: listings, visits and enquiries."}, {"label": "GEO", "text": "Visibility inside generated answers: mentions, citations and recommendations."}]},
+  {"type": "chips", "kicker": "Count the right thing", "title": "A citation is [not a recommendation]", "chips": ["Accurate mention", "Source citation", "Supplier recommendation", "Qualified enquiry"], "note": "A citation credits your information. A recommendation puts you forward. **Neither is a won mandate.**", "strong": true},
+  {"type": "list", "kicker": "Fund the real gap", "title": "Match the problem [to the spend]", "items": [{"title": "Service pages are inaccessible", "text": "Fix technical access, not more articles."}, {"title": "AI repeats an old specialism", "text": "Review sources and descriptions first."}, {"title": "Cited, but never shortlisted", "text": "Review positioning and supporting evidence."}, {"title": "Same tasks, new retainer", "text": "Reconcile scopes. Don't buy work twice."}]},
+  {"type": "point", "kicker": "Ask the agency", "title": "What finding would make you [recommend no spend]?", "text": "Ask which tasks are already covered, what new question the work answers, and what they control versus only observe. Reject guaranteed recommendations."},
+  {"type": "cta", "kicker": "The full guide", "title": "Keep SEO. Fund the unresolved problem.", "lede": "GEO vs SEO for professional services firms, with a decision table. Read the full guide via the link in our bio.", "url": "inkbotdesign.com/links"}
+ ]
+}
