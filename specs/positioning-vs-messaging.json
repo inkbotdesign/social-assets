@@ -1,0 +1,14 @@
+{
+ "slug": "positioning-vs-messaging",
+ "url": "https://inkbotdesign.com/positioning-vs-messaging/",
+ "cover": "blue",
+ "slides": [
+  {"type": "cover", "kicker": "Positioning vs messaging", "title": "Copy can't fix [a position nobody agreed].", "lede": "Firms that commission copy first usually pay for it twice. Settle five decisions in writing before anyone writes a word."},
+  {"type": "point", "kicker": "The difference", "title": "Positioning is a decision. [Messaging is the wording.]", "text": "Positioning decides who you serve, who you beat and why your fees hold. Messaging carries that decision. It cannot rescue a position nobody agreed on."},
+  {"type": "list", "kicker": "The decision gate", "title": "Five choices to [sign off in writing]", "items": [{"title": "Which clients", "text": "One specific client, not 'mid-market businesses'."}, {"title": "Which services lead", "text": "Two or three, not everything you do."}, {"title": "Against whom", "text": "Named alternatives, including doing nothing."}, {"title": "Why the fee holds", "text": "Why clients pay your rate, not a rival's."}, {"title": "What you stop claiming", "text": "Every genuine position excludes something."}]},
+  {"type": "compare", "kicker": "A simple test", "title": "Ask five clients. Then [ask your partners].", "cards": [{"label": "The lists match", "text": "You have a messaging problem. Fix the wording."}, {"label": "The lists differ", "text": "You have a positioning problem. A new website won't fix it."}]},
+  {"type": "stat", "kicker": "Why order matters", "title": "Incomplete messaging is [a symptom]", "stat": "42%", "text": "of B2B marketing decision-makers say their brand messaging is incomplete. 37% say it isn't highly differentiated.", "source": "Forrester Research"},
+  {"type": "point", "kicker": "Who decides", "title": "Name one decision-maker. [Consult the rest.]", "text": "Consensus produces a position broad enough that nobody objects, so nobody remembers it. Settle commercial disagreements with evidence. Settle wording after sign-off."},
+  {"type": "cta", "kicker": "The full guide", "title": "Settle the position, then write the copy.", "lede": "Positioning vs messaging, with a decision gate and a hierarchy. Read the full guide via the link in our bio.", "url": "inkbotdesign.com/links"}
+ ]
+}

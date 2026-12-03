@@ -1,0 +1,15 @@
+{
+ "slug": "posmsg-homepage-again",
+ "theme": "blue",
+ "source": "positioning-vs-messaging",
+ "test": {"pair": "posmsg-homepage-again", "version": "A", "hook_style": "scenario"},
+ "beats": [
+  {"text": "Your partners are rewriting the homepage copy [again]."},
+  {"text": "The copy isn't the problem. [Nobody agreed the position.]"},
+  {"kicker": "Before any copy", "text": "Who you serve, [who you beat], why your fee holds."},
+  {"text": "Which services lead, and [what you stop claiming]."},
+  {"text": "Name one decision-maker. [Consult the rest.]"},
+  {"text": "Then brief the copywriter. [Not before.]"}
+ ],
+ "end": {"title": "Settle the position, then write the copy.", "lede": "Full guide: link in bio", "url": "inkbotdesign.com/links"}
+}

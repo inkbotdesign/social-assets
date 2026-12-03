@@ -1,0 +1,16 @@
+{
+ "slug": "posmsg-five-decisions",
+ "theme": "dark",
+ "source": "positioning-vs-messaging",
+ "test": {"pair": "posmsg-homepage-again", "version": "B", "hook_style": "number"},
+ "beats": [
+  {"text": "5 decisions partners must sign off [before anyone writes copy]."},
+  {"text": "Which clients you serve. [Be specific.]"},
+  {"text": "Which two or three services [you lead with]."},
+  {"text": "Who you compete against, [including doing nothing]."},
+  {"text": "Why a client pays [your rate, not a rival's]."},
+  {"text": "What the firm [stops claiming]."},
+  {"text": "Copy written before these [gets paid for twice]."}
+ ],
+ "end": {"title": "Decide first. Then write.", "lede": "Full guide: link in bio", "url": "inkbotdesign.com/links"}
+}
