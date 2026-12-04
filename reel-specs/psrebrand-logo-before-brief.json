@@ -1,0 +1,15 @@
+{
+ "slug": "psrebrand-logo-before-brief",
+ "theme": "blue",
+ "source": "professional-services-rebranding",
+ "test": {"pair": "psrebrand-logo-before-brief", "version": "A", "hook_style": "mistake"},
+ "beats": [
+  {"text": "Mistake: commissioning [the logo] before your partners agree the brief."},
+  {"text": "Then the whole rebrand becomes an argument about a shade of blue."},
+  {"kicker": "Do this first", "text": "Name one sponsor who owns the project and the timeline."},
+  {"text": "Write five commercial criteria down. [Before any design.]"},
+  {"text": "Judge every concept against them, not against taste."},
+  {"text": "\"I don't like it\" is not a reason."}
+ ],
+ "end": {"title": "Partners decide rebrands. Logos don't.", "lede": "Full guide: link in bio", "url": "inkbotdesign.com/links"}
+}

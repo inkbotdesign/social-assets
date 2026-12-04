@@ -1,0 +1,15 @@
+{
+ "slug": "psrebrand-who-breaks-tie",
+ "theme": "dark",
+ "source": "professional-services-rebranding",
+ "test": {"pair": "psrebrand-logo-before-brief", "version": "B", "hook_style": "question"},
+ "beats": [
+  {"text": "When your partners split on the rebrand, [who breaks the tie]?"},
+  {"text": "If nobody knows, the project stalls in the partnership room."},
+  {"kicker": "Small firm", "text": "Everyone signs the brief. A majority decides the design."},
+  {"kicker": "Large firm", "text": "Three partners decide. The managing partner [casts the vote]."},
+  {"text": "Unanimity across 50 equity partners is a fantasy."},
+  {"text": "Set the rule before anyone sees a design."}
+ ],
+ "end": {"title": "Decide how you'll decide. Then brief the agency.", "lede": "Full guide: link in bio", "url": "inkbotdesign.com/links"}
+}

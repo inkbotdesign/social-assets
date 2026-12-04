@@ -1,0 +1,14 @@
+{
+ "slug": "professional-services-rebranding",
+ "url": "https://inkbotdesign.com/professional-services-rebranding/",
+ "cover": "blue",
+ "slides": [
+  {"type": "cover", "kicker": "Professional services rebranding", "title": "Rebrands fail in [the partnership room], not the studio.", "lede": "Seven stages, in order. Skip the order and a good logo launches on a muddled message."},
+  {"type": "point", "kicker": "Stage 1", "title": "Write the brief [before anyone opens a design file]", "text": "Name one sponsor. Agree five criteria in writing: the clients you want more of, the fee level you hold, what to grow, what to keep, and what your regulator permits."},
+  {"type": "compare", "kicker": "The tie-break rule", "title": "Size [the decision rule] to the partnership", "cards": [{"label": "Five partners", "text": "Unanimity on the written brief. Majority on execution."}, {"label": "Fifty partners", "text": "A three-person brand committee. The managing partner holds the casting vote."}]},
+  {"type": "list", "kicker": "The order", "title": "Seven stages. [The order matters] more than the design.", "items": [{"title": "Governance", "text": "Partners agree the brief and a tie-break rule."}, {"title": "Diagnosis", "text": "Find where real capability is hidden."}, {"title": "Positioning", "text": "Why you over two named rivals?"}, {"title": "Regulation", "text": "Check names and claims before design starts."}, {"title": "Client migration", "text": "Brief top clients and referrers personally."}, {"title": "Rollout, then measurement", "text": "Proposals first. Then three honest indicators."}]},
+  {"type": "stat", "kicker": "Why it matters", "title": "Reputation [weighs on the appointment]", "stat": "84%", "text": "of clients rated strong brand reputation as very important when considering appointing an accountancy firm.", "source": "Accountancy Brand Survey, 2024"},
+  {"type": "point", "kicker": "Stage 7", "title": "Revenue after a rebrand [proves nothing on its own]", "text": "Pick three indicators before launch and baseline the previous 12 months: pitch conversion, enquiry fit and how often partners discount to close."},
+  {"type": "cta", "kicker": "The full guide", "title": "Agree the position first. Then draw anything.", "lede": "Seven stages for UK law, accountancy, advisory and consulting firms. Read the full guide via the link in our bio.", "url": "inkbotdesign.com/links"}
+ ]
+}
