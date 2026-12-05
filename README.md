@@ -71,3 +71,36 @@ The **Render reels** Action (`.github/workflows/render-reels.yml`) renders `reel
 - Text stays inside the reel safe zone (y 300-1460, x 84-930), clear of Instagram's top bar, caption and side buttons; type shrinks to 76% if needed, otherwise the run fails with "text does not fit".
 - Background music: four original tracks in `reel/tracks/` (boardroom, clarity, focus, momentum), synthesised from scratch by `reel/tracks/make_tracks.py`, so there is nothing to license. Each reel gets one picked from its slug so consecutive reels vary; set `"audio": "focus"` (etc.) in a spec to choose. The track starts on the beat (no slow intro), is trimmed to the reel and faded out, and is mixed for phone speakers (melody and chords carry without bass). Trending Instagram audio can't be added through Planable; add it in the Instagram app if you want it.
 - UK English, sentence case, no em dashes, facts from the post or the locked brand facts only.
+
+
+## Stories (question cards)
+
+Planable can't add Instagram poll or question stickers, so a story asks one question and people answer by replying to the story (replies arrive as DMs). One card a day, used on Instagram and Facebook stories.
+
+```
+# write story-specs/<slug>.json, then push only the spec:
+git add story-specs/<slug>.json && git commit -m "Story: <slug>" && git push
+```
+
+The "Render stories" Action renders `stories/<slug>/story.png` (1080 x 1920) and commits it. Raw URL:
+`https://raw.githubusercontent.com/inkbotdesign/social-assets/main/stories/<slug>/story.png`
+
+Spec:
+
+```json
+{
+  "slug": "fee-challenge-question",
+  "theme": "blue",
+  "kicker": "Quick question for partners",
+  "question": "When a client challenges your fee, what are they [really questioning]?",
+  "options": ["Whether the work is worth it", "Whether you are the right firm", "Whether they can get it cheaper"]
+}
+```
+
+- `question`: required, max 16 words, ends with "?". `[words]` show in the accent colour.
+- `theme`: "dark" (default) or "blue". Alternate day to day.
+- `kicker`: optional, max 6 words.
+- `options`: optional, 2-4 answers of max 8 words, shown as A-D; the reply line becomes "Reply with A, B or C". Without options it says "Reply to this story".
+- `reply`: optional custom reply line, max 8 words.
+- UK English, sentence case, no em dashes, no emoji. Content stays inside y 300-1560 (clear of the story header and reply bar); the renderer shrinks type to fit and fails if it can't.
+- Local render: `node story/render.mjs story-specs/<slug>.json`
