@@ -43,9 +43,9 @@ jobs:
             if [ "$SLUG" = "all" ]; then files=$(ls story-specs/*.json)
             else files="story-specs/${SLUG}.json"; [ -f "$files" ] || { echo "::error::No spec at $files"; exit 1; }; fi
           elif [ -z "$BEFORE" ] || [ "$BEFORE" = "0000000000000000000000000000000000000000" ]; then
-            files=$(git diff-tree --no-commit-id --name-only --diff-filter=AM -r HEAD -- 'story-specs/*.json')
+            files=$(git diff-tree --no-commit-id --name-only --diff-filter=AMR -r HEAD -- 'story-specs/*.json')
           else
-            files=$(git diff --name-only --diff-filter=AM "$BEFORE" HEAD -- 'story-specs/*.json')
+            files=$(git diff --name-only --diff-filter=AMR "$BEFORE" HEAD -- 'story-specs/*.json')
           fi
           echo "Story specs to render:"; echo "$files"
           { echo 'files<<EOF'; echo "$files"; echo 'EOF'; } >> "$GITHUB_OUTPUT"
