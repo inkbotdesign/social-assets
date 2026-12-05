@@ -1,0 +1,7 @@
+{
+  "slug": "test-fee-challenge",
+  "theme": "blue",
+  "kicker": "Quick question for partners",
+  "question": "When a client challenges your fee, what are they [really questioning]?",
+  "options": ["Whether the work is worth it", "Whether you are the right firm", "Whether they can get it cheaper"]
+}

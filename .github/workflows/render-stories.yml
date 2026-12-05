@@ -13,7 +13,7 @@ on:
   workflow_dispatch:
     inputs:
       slug:
-        description: 'Reel spec slug to render, or "all"'
+        description: 'Story spec slug to render, or "all"'
         required: true
 
 permissions:
