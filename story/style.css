@@ -11,7 +11,7 @@ body{background:#000;font-family:"Inter",sans-serif;font-feature-settings:"ss01"
 .blue .grid{--maj:rgba(255,255,255,.11);--min:rgba(255,255,255,.045)}
 .brand{position:absolute;left:84px;top:300px;display:flex;align-items:center;gap:16px;color:var(--text);font-weight:800;letter-spacing:-.03em;font-size:30px}
 .brand img{height:32px}
-.stage{position:absolute;left:84px;right:84px;top:400px;bottom:420px;display:flex;flex-direction:column;justify-content:center}
+.stage{position:absolute;left:84px;right:84px;top:400px;bottom:490px;display:flex;flex-direction:column;justify-content:center}
 .kicker{font-size:calc(38px*var(--k));font-weight:600;color:var(--acc);margin-bottom:calc(40px*var(--k))}
 .q{font-size:calc(104px*var(--k));line-height:1.02;font-weight:800;letter-spacing:-.045em;color:var(--text)}
 .acc{color:var(--acc)}

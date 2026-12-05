@@ -1,0 +1,10 @@
+{
+  "slug": "homepage-rewrites-question",
+  "theme": "blue",
+  "question": "How many times has your homepage copy been [rewritten]?",
+  "options": [
+    "Once",
+    "Two or three times",
+    "We've lost count"
+  ]
+}

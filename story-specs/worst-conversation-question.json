@@ -1,0 +1,11 @@
+{
+  "slug": "worst-conversation-question",
+  "theme": "blue",
+  "kicker": "Quick question for partners",
+  "question": "Which conversation goes [worst] at your firm?",
+  "options": [
+    "The fee conversation",
+    "The scope conversation",
+    "The renewal conversation"
+  ]
+}

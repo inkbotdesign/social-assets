@@ -1,0 +1,10 @@
+{
+  "slug": "brand-owner-question",
+  "theme": "dark",
+  "question": "Who actually [owns the brand] at your firm today?",
+  "options": [
+    "The managing partner",
+    "Marketing",
+    "Nobody, really"
+  ]
+}

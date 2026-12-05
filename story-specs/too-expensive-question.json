@@ -1,0 +1,11 @@
+{
+  "slug": "too-expensive-question",
+  "theme": "dark",
+  "kicker": "Quick question for partners",
+  "question": "When a prospect says \"too expensive\", what do they [usually mean]?",
+  "options": [
+    "The budget really is tight",
+    "They can't see the difference",
+    "They're comparing on price"
+  ]
+}

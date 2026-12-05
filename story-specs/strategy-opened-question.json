@@ -1,0 +1,10 @@
+{
+  "slug": "strategy-opened-question",
+  "theme": "dark",
+  "question": "When did your partners last [open the brand strategy]?",
+  "options": [
+    "This quarter",
+    "This year",
+    "Can't remember"
+  ]
+}

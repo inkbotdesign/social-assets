@@ -1,0 +1,10 @@
+{
+  "slug": "acquired-names-question",
+  "theme": "blue",
+  "question": "After an acquisition, which name do clients [keep using]?",
+  "options": [
+    "Ours",
+    "The old firm's",
+    "Both, confusingly"
+  ]
+}

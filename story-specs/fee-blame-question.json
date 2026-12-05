@@ -1,0 +1,10 @@
+{
+  "slug": "fee-blame-question",
+  "theme": "blue",
+  "question": "When a fee gets challenged, what gets [the blame first]?",
+  "options": [
+    "The client",
+    "The pitch",
+    "The pricing"
+  ]
+}

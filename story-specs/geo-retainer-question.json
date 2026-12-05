@@ -1,0 +1,10 @@
+{
+  "slug": "geo-retainer-question",
+  "theme": "dark",
+  "question": "Has an agency pitched you a [GEO retainer] yet?",
+  "options": [
+    "Yes, and we signed",
+    "Yes, and we declined",
+    "Not yet"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "slug": "better-than-you-look-question",
+  "theme": "blue",
+  "question": "Is your firm [better than it looks] online?",
+  "options": [
+    "Yes, by a distance",
+    "About even",
+    "Honestly, no"
+  ]
+}
