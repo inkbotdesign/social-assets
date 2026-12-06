@@ -1,0 +1,14 @@
+{
+ "slug": "competitor-brand-audit",
+ "url": "https://inkbotdesign.com/competitor-brand-audit/",
+ "cover": "dark",
+ "slides": [
+  {"type": "cover", "kicker": "Competitor brand audit", "title": "58% of consulting buyers [pick a winner] before evaluation.", "lede": "The comparison with your rivals happens before the formal tender starts. Most firms never score it."},
+  {"type": "stat", "kicker": "The research gap", "title": "Buyers [can't tell firms apart] without digging", "stat": "83%", "text": "of management consulting buyers cannot distinguish between firms without conducting research. A competitor audit shows what that research finds, on your rivals and on you.", "source": "LinkedIn research"},
+  {"type": "list", "kicker": "The matrix", "title": "Six criteria, [weighted before anyone is scored]", "items": [{"title": "Specialism clarity", "text": "Weight 25. One client type, stated identically."}, {"title": "Proof of outcomes", "text": "Weight 25. Named, dated, verifiable outcomes."}, {"title": "Competence signals", "text": "Weight 15. Credentials a buyer can check."}, {"title": "Partner-level consistency", "text": "Weight 15. Partners describe the firm alike."}, {"title": "Distinctiveness", "text": "Weight 10. Recognisable without the logo."}, {"title": "Discoverability", "text": "Weight 10. Described accurately in search and AI."}]},
+  {"type": "compare", "kicker": "Claim or proof", "title": "A rival saying it [is not] a rival proving it", "cards": [{"label": "Scores 1", "text": "\"Market-leading\" with no source behind it."}, {"label": "Scores 4", "text": "A named, dated outcome confirmed by an independent source."}]},
+  {"type": "point", "kicker": "The structural test", "title": "Target the gap [a rival can't easily close]", "text": "Score each gap 1 to 3 for commercial significance and 1 to 3 for difficulty to fix. Multiply them. A 9 is your target."},
+  {"type": "chips", "kicker": "The one-page output", "title": "What partners [should leave with]", "chips": ["Three biggest gaps", "One positioning decision", "One claim to stop"], "note": "If the managing partner can't say **what changes on Monday**, the audit isn't finished.", "strong": true},
+  {"type": "cta", "kicker": "The full guide", "title": "Score rivals on evidence, not screenshots.", "lede": "Five stages, a weighted matrix and a worked example. Read the full guide via the link in our bio.", "url": "inkbotdesign.com/links"}
+ ]
+}
