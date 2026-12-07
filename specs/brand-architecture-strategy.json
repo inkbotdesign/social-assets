@@ -1,0 +1,14 @@
+{
+ "slug": "brand-architecture-strategy",
+ "url": "https://inkbotdesign.com/brand-architecture-strategy/",
+ "cover": "blue",
+ "slides": [
+  {"type": "cover", "kicker": "Brand architecture budgets", "title": "Your agency fee is [one of three] architecture costs.", "lede": "Most firms budget for the strategy fee alone. Implementation and partner time arrive later, unbudgeted."},
+  {"type": "list", "kicker": "The cost lines", "title": "Where the [money actually goes]", "items": [{"title": "Strategy and naming", "text": "Agency fee, driven by names and audit depth."}, {"title": "Visual identity changes", "text": "Agency fee or a separate scope."}, {"title": "Website and redirects", "text": "Separate web build: pages, CMS, domains."}, {"title": "Email, signage, proposals", "text": "Internal or print supplier."}, {"title": "Legal and regulatory checks", "text": "Legal advisers, if entity names change."}, {"title": "Partner time", "text": "Your firm: workshops and sign-off rounds."}]},
+  {"type": "point", "kicker": "Where the cost hides", "title": "A tidy architecture [that never ships] is a PDF", "text": "Implementation is where the budget slips. If the structure never reaches the website, email domains and proposal templates, you have paid for a document."},
+  {"type": "chips", "kicker": "The third cost", "title": "Partner time [is a budget line] too", "chips": ["Meetings", "Workshops", "Sign-off rounds"], "note": "Partner decision time is **the least predictable input** in the whole project.", "strong": true},
+  {"type": "compare", "kicker": "Our fee, stated openly", "title": "What a [£7,500 fixed fee] covers", "cards": [{"label": "Covered", "text": "One brand, typically 4 to 6 weeks, no hourly billing."}, {"label": "Scoped separately", "text": "Multi-brand architecture, naming, trademark legal work, website build."}]},
+  {"type": "point", "kicker": "Before you sign", "title": "Ask what the fee [does not] cover", "text": "Red flags: the proposal opens with a logo, no named senior person leads the work, or the fee excludes implementation without saying so."},
+  {"type": "cta", "kicker": "The full guide", "title": "Budget all three costs [before you brief].", "lede": "Process, cost drivers and a model decision matrix. Read the full guide via the link in our bio.", "url": "inkbotdesign.com/links"}
+ ]
+}
