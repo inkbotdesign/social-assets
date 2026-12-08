@@ -1,0 +1,79 @@
+{
+ "slug": "raise-accounting-fees",
+ "url": "https://inkbotdesign.com/raise-accounting-fees/",
+ "cover": "dark",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "Raising accounting fees",
+   "title": "Adding 25% to cost [doesn't give] a 25% margin.",
+   "lede": "On a £255 monthly cost, adding 25% gives £318.75: a 20% margin. A true 25% margin needs £340. A hypothetical example from our guide."
+  },
+  {
+   "type": "list",
+   "kicker": "The worked example",
+   "title": "One fixed-fee engagement, [costed properly]",
+   "items": [
+    {
+     "title": "Loaded delivery cost",
+     "text": "£210 a month."
+    },
+    {
+     "title": "Software allocation",
+     "text": "£15 a month."
+    },
+    {
+     "title": "Supervision and rework",
+     "text": "£30 a month."
+    },
+    {
+     "title": "Total monthly cost",
+     "text": "£255, against a £300 fee."
+    },
+    {
+     "title": "Current margin",
+     "text": "£45, or 15% of revenue."
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "kicker": "The right formula",
+   "title": "Divide by [one minus the margin]",
+   "stat": "£340",
+   "text": "Required fee = £255 ÷ (1 − 0.25). That is a £40 monthly increase on the current £300 fee.",
+   "source": "Hypothetical example, Inkbot Design guide"
+  },
+  {
+   "type": "chips",
+   "kicker": "Classify it first",
+   "title": "Three cases, [three conversations]",
+   "chips": [
+    "Same work, higher price",
+    "Historic underpricing",
+    "Genuinely new scope"
+   ],
+   "note": "Quote new scope separately. **Never hide it** in a general increase.",
+   "strong": true
+  },
+  {
+   "type": "point",
+   "kicker": "Brand can't cover it",
+   "title": "A redesign [cannot substitute] for the service promised",
+   "text": "Reconcile what was promised, what was delivered and what the new charge buys before you ask a client to judge the price."
+  },
+  {
+   "type": "point",
+   "kicker": "Put it in writing",
+   "title": "Silence is [not acceptance]",
+   "text": "Confirm the change in writing before the first affected invoice, check the engagement's notice terms, and record the acceptance you need."
+  },
+  {
+   "type": "cta",
+   "kicker": "The full guide",
+   "title": "Price from cost, [then check the margin].",
+   "lede": "Classify the change, build the floor, then write to clients. Read the full guide via the link in our bio.",
+   "url": "inkbotdesign.com/links"
+  }
+ ]
+}

@@ -1,0 +1,80 @@
+{
+ "slug": "premium-pricing-strategy",
+ "url": "https://inkbotdesign.com/premium-pricing-strategy/",
+ "cover": "blue",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "Premium fees",
+   "title": "Everyone thinks premium means better. [Buyers want safer.]",
+   "lede": "Forrester found 43% of B2B buyers make defensive purchase decisions more than 70% of the time. A premium fee wins when it looks like the lower-risk choice."
+  },
+  {
+   "type": "list",
+   "kicker": "Three tests, in order",
+   "title": "Every premium fee [has to pass]",
+   "items": [
+    {
+     "title": "Recognition",
+     "text": "Buyers see the difference when comparing."
+    },
+    {
+     "title": "Justification",
+     "text": "Your champion can defend the fee internally."
+    },
+    {
+     "title": "Experience",
+     "text": "Delivery matches what the fee promised."
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "kicker": "Where trust breaks",
+   "title": "Buyers notice [the contradiction]",
+   "stat": "69%",
+   "text": "Gartner found 69% of B2B buyers saw inconsistencies between a supplier's website and what its salespeople told them.",
+   "source": "Gartner 2025 Sales Survey"
+  },
+  {
+   "type": "compare",
+   "kicker": "The sequence",
+   "title": "Fix doubt [before the rate card]",
+   "cards": [
+    {
+     "label": "Backwards",
+     "text": "Launch the rebrand, then put the rates up."
+    },
+    {
+     "label": "In order",
+     "text": "Fix positioning first, then reprice at the next engagement cycle."
+    }
+   ]
+  },
+  {
+   "type": "chips",
+   "kicker": "Signs it is working",
+   "title": "A premium you can [actually sustain]",
+   "chips": [
+    "Renewals without discounts",
+    "Lost bids are lowest-fee",
+    "One-sentence difference"
+   ],
+   "note": "Frequent \"sharpen your pencil\" requests mean the fee **can't be defended internally**.",
+   "strong": true
+  },
+  {
+   "type": "point",
+   "kicker": "On discounts",
+   "title": "A discount [resets your reference price]",
+   "text": "Trade added scope for fees instead. Once a buyer has paid less, that becomes the number future proposals are judged against."
+  },
+  {
+   "type": "cta",
+   "kicker": "The full guide",
+   "title": "Become the [lower-risk choice] first.",
+   "lede": "The three tests every premium fee has to pass. Read the full guide via the link in our bio.",
+   "url": "inkbotdesign.com/links"
+  }
+ ]
+}

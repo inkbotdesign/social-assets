@@ -1,0 +1,76 @@
+{
+ "slug": "brand-inconsistency",
+ "url": "https://inkbotdesign.com/brand-inconsistency/",
+ "cover": "blue",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "The trust tax",
+   "title": "Brand guidelines fix the logo. [Not the gap.]",
+   "lede": "Edelman found 88% of people rate trusting a brand as a critical purchase criterion. Every unexplained difference across your firm is a question buyers must settle first."
+  },
+  {
+   "type": "stat",
+   "kicker": "What shapes a view",
+   "title": "Experience outweighs [what you say about yourself]",
+   "stat": "70%",
+   "text": "Seventy per cent of people say their own experience shapes their view of a brand before purchase, against 50% for what the brand says on its own channels.",
+   "source": "As cited in the Inkbot Design guide"
+  },
+  {
+   "type": "chips",
+   "kicker": "Who buyers believe",
+   "title": "Peers outrank [brand-owned] sources",
+   "chips": [
+    "Friends and family 84%",
+    "Customers like them 80%",
+    "Reviews 68%",
+    "Brand channels 50%"
+   ],
+   "note": "Peer sources outscore brand-owned ones **by 30 points or more**.",
+   "strong": true
+  },
+  {
+   "type": "point",
+   "kicker": "Explained or not",
+   "title": "An [explained] difference costs little",
+   "text": "A dated transition plan after a merger is fine. An office acquired three years ago that still answers the phone under its old name triggers an investigation."
+  },
+  {
+   "type": "list",
+   "kicker": "Audit before you brief",
+   "title": "Four steps, [in this order]",
+   "items": [
+    {
+     "title": "Collect what the firm says",
+     "text": "Every claim it makes about itself."
+    },
+    {
+     "title": "Collect what everyone else says",
+     "text": "Reviews, referees and client accounts."
+    },
+    {
+     "title": "List every contradiction",
+     "text": "Ranked by how early buyers meet it."
+    },
+    {
+     "title": "Fix behaviour first",
+     "text": "Then words. Visuals come last."
+    }
+   ]
+  },
+  {
+   "type": "point",
+   "kicker": "The costliest gap",
+   "title": "Your promise versus [what clients report]",
+   "text": "The most expensive inconsistency is rarely visual. It is the gap between what the firm promises and what its clients say about it."
+  },
+  {
+   "type": "cta",
+   "kicker": "The full guide",
+   "title": "Audit the gap [before you brief] a rebrand.",
+   "lede": "Where inconsistency costs your firm trust, and the order to fix it. Read the full guide via the link in our bio.",
+   "url": "inkbotdesign.com/links"
+  }
+ ]
+}

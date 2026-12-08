@@ -1,0 +1,74 @@
+{
+ "slug": "distinctiveness-vs-differentiation",
+ "url": "https://inkbotdesign.com/distinctiveness-vs-differentiation/",
+ "cover": "blue",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "Regulated firms",
+   "title": "Differentiation isn't your first job. [Distinctiveness is.]",
+   "lede": "In 2024, FCA interventions led authorised firms to amend or withdraw 19,766 financial promotions. In a regulated market, a fragile claim has a price attached."
+  },
+  {
+   "type": "stat",
+   "kicker": "Where the exposure sits",
+   "title": "Most amended ads [were not paid ads]",
+   "stat": "84%",
+   "text": "The ASA secured the amendment or withdrawal of 33,903 ads in 2024, and 84% were non-paid online ads: websites and social, not the campaign you commissioned.",
+   "source": "ASA/CAP, 2024"
+  },
+  {
+   "type": "point",
+   "kicker": "How buyers choose",
+   "title": "Buyers retrieve the [two or three firms] they can name",
+   "text": "They choose from that short set. Being easy to recall comes before being persuasive."
+  },
+  {
+   "type": "compare",
+   "kicker": "Two different levers",
+   "title": "They are [not equal levers]",
+   "cards": [
+    {
+     "label": "Distinctiveness",
+     "text": "Brand codes buyers recognise and recall at the moment of choice."
+    },
+    {
+     "label": "Differentiation",
+     "text": "A claim competitors can copy within a cycle or two."
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "kicker": "The order that works",
+   "title": "Build it [in this order]",
+   "items": [
+    {
+     "title": "Distinctive codes first",
+     "text": "Be easy to name and recall."
+    },
+    {
+     "title": "One defensible claim",
+     "text": "Prove it operationally before you say it."
+    },
+    {
+     "title": "A governed system",
+     "text": "Codes, claims and approved variations everywhere."
+    }
+   ]
+  },
+  {
+   "type": "point",
+   "kicker": "The tell",
+   "title": "The rebrand brief that has it [backwards]",
+   "text": "If the brief spends more energy on what you will claim than on whether buyers can recall you, and whether the claim survives a compliance read, it is inverted."
+  },
+  {
+   "type": "cta",
+   "kicker": "The full guide",
+   "title": "Be [easy to name] before you are clever.",
+   "lede": "Why regulated firms optimise the wrong lever, and the order to fix it. Read the full guide via the link in our bio.",
+   "url": "inkbotdesign.com/links"
+  }
+ ]
+}

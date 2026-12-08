@@ -1,0 +1,82 @@
+{
+ "slug": "specialist-consulting-branding",
+ "url": "https://inkbotdesign.com/specialist-consulting-branding/",
+ "cover": "dark",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "Specialist consultancies",
+   "title": "You're not selling a service. [You're reducing risk.]",
+   "lede": "A £6m change-management consultancy lost a public-sector pitch to a firm half its size. The buying committee was seven people, each personally exposed if the programme failed."
+  },
+  {
+   "type": "stat",
+   "kicker": "How buyers buy now",
+   "title": "Most buyers [would rather skip] the sales rep",
+   "stat": "61%",
+   "text": "Gartner reports 61% of B2B buyers now prefer a rep-free buying experience. Your brand has to make the case before anyone speaks to you.",
+   "source": "Gartner"
+  },
+  {
+   "type": "point",
+   "kicker": "The sentence test",
+   "title": "\"Clients hire us because they are afraid [that...]\"",
+   "text": "Finish it with something specific enough to exclude most firms. If any competitor could finish it the same way, it is not narrow enough."
+  },
+  {
+   "type": "list",
+   "kicker": "Five stages",
+   "title": "How specialist firms [get chosen]",
+   "items": [
+    {
+     "title": "Define the decision risk",
+     "text": "Name what the client fears."
+    },
+    {
+     "title": "Make one expertise legible",
+     "text": "Clear in seconds, not merely admired."
+    },
+    {
+     "title": "Turn expertise into proof",
+     "text": "Named outcomes, not adjectives."
+    },
+    {
+     "title": "Lower buying friction",
+     "text": "Buyers can decide before the first call."
+    },
+    {
+     "title": "Apply judgement",
+     "text": "Never claim credibility the market won't believe."
+    }
+   ]
+  },
+  {
+   "type": "compare",
+   "kicker": "Legibility first",
+   "title": "Sounding different [is not enough]",
+   "cards": [
+    {
+     "label": "Admired",
+     "text": "Distinctive language, but buyers can't say what you do best."
+    },
+    {
+     "label": "Legible",
+     "text": "A peer outside your sector can say who you serve."
+    }
+   ]
+  },
+  {
+   "type": "point",
+   "kicker": "Discovery is shifting",
+   "title": "AI chatbots now [rival peer referrals]",
+   "text": "EMARKETER reports 32% of B2B buyers use generative AI chatbots to discover vendors, nearly matching web search and peer recommendation at around 33% each."
+  },
+  {
+   "type": "cta",
+   "kicker": "The full guide",
+   "title": "Name the [risk you remove].",
+   "lede": "Write one sentence naming the decision risk your ideal client fears. Read the full guide via the link in our bio.",
+   "url": "inkbotdesign.com/links"
+  }
+ ]
+}

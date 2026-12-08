@@ -1,0 +1,91 @@
+{
+ "slug": "consultancy-branding-cost",
+ "url": "https://inkbotdesign.com/consultancy-branding-cost/",
+ "cover": "blue",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "Consultancy branding budgets",
+   "title": "The gap between £3k and £30k [isn't the logo].",
+   "lede": "Most firms compare branding quotes on deliverables. The real difference is how much commercial and strategic decision-making the work involves."
+  },
+  {
+   "type": "compare",
+   "kicker": "Two illustrative scopes",
+   "title": "What each budget [might buy]",
+   "cards": [
+    {
+     "label": "£3,000 engagement",
+     "text": "A visual identity refresh, revised colour palette and typography."
+    },
+    {
+     "label": "£30,000 engagement",
+     "text": "Stakeholder interviews, competitor analysis, positioning and messaging work."
+    }
+   ]
+  },
+  {
+   "type": "point",
+   "kicker": "Start with the problem",
+   "title": "Don't buy a logo when [partners disagree]",
+   "text": "If partners agree what the consultancy stands for, an identity refresh may be enough. If they disagree, strategy has to come first."
+  },
+  {
+   "type": "list",
+   "kicker": "Before you accept",
+   "title": "What a proposal [should spell out]",
+   "items": [
+    {
+     "title": "The commercial problem",
+     "text": "The gap the work must close."
+    },
+    {
+     "title": "Research and discovery",
+     "text": "Who is interviewed and what is reviewed."
+    },
+    {
+     "title": "Positioning and messaging",
+     "text": "What the firm will say, and why."
+    },
+    {
+     "title": "Visual identity deliverables",
+     "text": "Exactly which assets you receive."
+    },
+    {
+     "title": "Implementation and ownership",
+     "text": "Priced separately, with a named owner."
+    },
+    {
+     "title": "Approval and project management",
+     "text": "Who signs off and how it runs."
+    }
+   ]
+  },
+  {
+   "type": "chips",
+   "kicker": "The buying principle",
+   "title": "Buy the [smallest complete piece] of work",
+   "chips": [
+    "Fixed fee",
+    "Defined scope",
+    "Priced optional stages",
+    "Implementation separate"
+   ],
+   "note": "Every major cost should **trace to a business requirement**.",
+   "strong": true
+  },
+  {
+   "type": "point",
+   "kicker": "The figures, honestly",
+   "title": "These are [scenarios], not market averages",
+   "text": "The £3,000 and £30,000 figures are illustrative purchasing scenarios, not verified UK averages or recommended prices. Your number depends on the problem."
+  },
+  {
+   "type": "cta",
+   "kicker": "The full guide",
+   "title": "Price the problem, [not the deliverables].",
+   "lede": "What a growing consultancy should budget, and what to check first. Read the full guide via the link in our bio.",
+   "url": "inkbotdesign.com/links"
+  }
+ ]
+}

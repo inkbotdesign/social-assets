@@ -1,0 +1,82 @@
+{
+ "slug": "google-ai-overviews",
+ "url": "https://inkbotdesign.com/google-ai-overviews/",
+ "cover": "dark",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "AI search",
+   "title": "AI cited you. Only [1% of visits] clicked through.",
+   "lede": "Pew Research Center found users clicked a link inside an AI summary on just 1% of visits to search pages containing one. Being cited is not being chosen."
+  },
+  {
+   "type": "stat",
+   "kicker": "Ordinary results too",
+   "title": "Normal links [get fewer clicks] beside a summary",
+   "stat": "8% vs 15%",
+   "text": "Traditional results were clicked on 8% of visits with an AI summary, against 15% without one. Pew's data is observational, not proof of cause.",
+   "source": "Pew Research Center, March 2025"
+  },
+  {
+   "type": "compare",
+   "kicker": "Keep them separate",
+   "title": "Two numbers [firms wrongly merge]",
+   "cards": [
+    {
+     "label": "A citation",
+     "text": "Records visibility. It is not an enquiry."
+    },
+    {
+     "label": "A visit",
+     "text": "Records engagement. It is not proof of suitability."
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "kicker": "Test one service page",
+   "title": "Can a prospect [judge fit] from it?",
+   "items": [
+    {
+     "title": "Diagnosis",
+     "text": "Which client problem it addresses."
+    },
+    {
+     "title": "Trade-off",
+     "text": "What would change the recommendation."
+    },
+    {
+     "title": "Boundary",
+     "text": "When the service would be unsuitable."
+    },
+    {
+     "title": "Evidence",
+     "text": "What supports each claim."
+    },
+    {
+     "title": "Next decision",
+     "text": "What a prospect should bring to a call."
+    }
+   ]
+  },
+  {
+   "type": "point",
+   "kicker": "Before more content",
+   "title": "Settle [partner disagreement] on positioning first",
+   "text": "Publishing more pages will not help a buyer judge fit if the partners still describe the firm differently."
+  },
+  {
+   "type": "point",
+   "kicker": "Ask new prospects",
+   "title": "Ask how they found you, and [allow several answers]",
+   "text": "Keep \"not known\" as a valid answer. Record visibility, website visits and enquiries as three separate figures."
+  },
+  {
+   "type": "cta",
+   "kicker": "The full guide",
+   "title": "Write pages that help buyers [judge fit].",
+   "lede": "Why being cited is not being chosen, and what to measure instead. Read the full guide via the link in our bio.",
+   "url": "inkbotdesign.com/links"
+  }
+ ]
+}
