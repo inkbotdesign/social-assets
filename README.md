@@ -4,6 +4,15 @@ This repo stores Inkbot Design's Instagram carousel images and the template that
 
 `https://raw.githubusercontent.com/inkbotdesign/social-assets/main/instagram/<slug>/slide-<n>.png`
 
+## Choosing what to post (Stuart, 8 Dec 2026)
+
+Standing guidance for the autopilot when it picks a source and writes a carousel. The scheduled task's own rules (Instagram operating rules, performance update, house rules) win if anything here differs.
+
+- **Parked ideas first.** Planable holds many of Stuart's own Instagram posts that are approved but not set to publish (most from Aug to Oct 2026). Before choosing evergreen sources for a free Instagram day, scan them (Instagram page, status "approved", outside the autopilot campaigns) for strong ideas that haven't run as a carousel in the last 3 weeks. Rework the idea as a new carousel built from a live guide on inkbotdesign.com that carries the facts and numbers. Never republish a parked caption or its slides, and never change, schedule or re-enable a parked post.
+- **Check the source page.** Don't build a carousel from a page whose live copy contains "£110M", "160+ reviews", "Top 30", "three-page", "studio" or a bare "£3,000 per month". Pick another source and list the page in the run's report so Stuart can fix it on the site.
+- **Design for saves.** When a carousel carries a formula, a checklist, a price range or a diagnostic, add one short line to the caption just before the closing question saying why it is worth saving (for example "Worth saving before your next fee review.").
+- **One claim, one source.** Each carousel uses one guide. Numbers from third-party studies keep their source and any caveat the guide gives (for example "US benchmark" or "observational").
+
 ## Making a carousel
 
 ```bash
