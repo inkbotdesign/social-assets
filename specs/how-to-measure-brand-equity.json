@@ -1,0 +1,14 @@
+{
+ "slug": "how-to-measure-brand-equity",
+ "url": "https://inkbotdesign.com/how-to-measure-brand-equity/",
+ "cover": "dark",
+ "slides": [
+  {"type": "cover", "kicker": "Measuring brand equity", "title": "Website traffic is not brand equity. [Four numbers] are.", "lede": "Traffic measures attention. Equity is what that attention does to a decision: who shortlists you, who refers you and what fee you hold."},
+  {"type": "compare", "kicker": "Attention versus equity", "title": "What firms track, and [what actually counts]", "cards": [{"label": "Usually tracked", "text": "Traffic, impressions, followers and generic share of voice."}, {"label": "Worth tracking", "text": "Shortlist rate, win rate, fee resilience and sales cycle length."}]},
+  {"type": "list", "kicker": "The four numbers", "title": "Track these on a [rolling 12 months]", "items": [{"title": "Shortlist rate", "text": "How often you are invited to pitch."}, {"title": "Win rate against named rivals", "text": "Split by referral, tender, inbound and client."}, {"title": "Fee resilience", "text": "How often proposals survive without a discount."}, {"title": "Sales cycle length", "text": "A stronger brand shortens the time to trust."}]},
+  {"type": "stat", "kicker": "Small samples mislead", "title": "Below [20 to 30 pitches] a year, percentages swing", "stat": "20–30", "text": "With fewer pitches, one result moves the rate. Record each loss reason in a sentence and read them quarterly instead.", "source": "Inkbot Design guide"},
+  {"type": "point", "kicker": "The partner test", "title": "Five partners, five answers: the [market hears five]", "text": "Ask each partner, separately and in writing, to finish \"We are the firm that...\" Compare the answers before you spend anything on identity."},
+  {"type": "point", "kicker": "Read the signals together", "title": "Strong NPS and a [falling shortlist rate]", "text": "That is a visibility problem, not a delivery problem. Net Promoter Score only asks people who already know you."},
+  {"type": "cta", "kicker": "The full guide", "title": "Measure [before you rebrand], not after.", "lede": "Four layers, a partner-proof scorecard and a budget. Read the full guide via the link in our bio.", "url": "inkbotdesign.com/links"}
+ ]
+}
