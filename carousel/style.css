@@ -6,15 +6,15 @@
 body{background:#ccc;font-family:"Inter",sans-serif;font-feature-settings:"ss01","cv11"}
 .s{--k:1;width:1080px;height:1440px;position:relative;overflow:hidden;display:flex;flex-direction:column;padding:180px 84px 180px;isolation:isolate;margin-bottom:20px;background:var(--paper);color:var(--slate);
   --acc:var(--blue);--text:var(--ink);--muted:var(--grey);--line:#D6DDE8}
-.s::before{content:"";position:absolute;inset:0;z-index:-1;--maj:color-mix(in oklab,var(--acc) 13%,transparent);--min:color-mix(in oklab,var(--acc) 5.5%,transparent);
-  background-image:linear-gradient(to right,var(--maj) 1px,transparent 1px),linear-gradient(to bottom,var(--maj) 1px,transparent 1px),linear-gradient(to right,var(--min) 1px,transparent 1px),linear-gradient(to bottom,var(--min) 1px,transparent 1px);
-  background-size:120px 120px,120px 120px,30px 30px,30px 30px;-webkit-mask-image:linear-gradient(to bottom,#000 0%,#000 55%,transparent 100%)}
+/* Backgrounds (Dec 2026, matching inkbotdesign.com): no grid or pattern. Light slides are flat
+   paper; blue slides flat brand blue; dark slides flat ink with a faint, smooth pool of brand
+   blue in the top-right corner (peak about 12%, many stops so it never bands). */
+.s::before{content:"";position:absolute;inset:0;z-index:-1;display:none}
 .dark{background:var(--ink);color:#A3ACBB;--acc:#7AA7FF;--text:#F3F6FB;--muted:#A3ACBB;--line:rgba(255,255,255,.14)}
+.dark::before{display:block;background:radial-gradient(75% 55% at 88% 16%,rgba(0,66,199,.12) 0%,rgba(0,66,199,.1) 15%,rgba(0,66,199,.075) 30%,rgba(0,66,199,.05) 45%,rgba(0,66,199,.028) 60%,rgba(0,66,199,.012) 75%,rgba(0,66,199,.004) 88%,transparent 100%)}
 .blue{background:var(--blue);color:#DBE6FF;--acc:#fff;--text:#fff;--muted:#C4D4FB;--line:rgba(255,255,255,.25)}
-.blue::before{display:none}
-/* Blue cover: white title, pale-blue highlight, faint white grid like the dark cover */
+/* Blue cover: white title, pale-blue highlight, flat blue */
 .cover-blue{--acc:#A8C5FF;--muted:#C4D4FB}
-.blue.cover-blue::before{display:block;--maj:rgba(255,255,255,.11);--min:rgba(255,255,255,.045)}
 .mid .kicker{margin-top:auto}
 .kicker{font-size:calc(30px*var(--k));font-weight:600;color:var(--acc);letter-spacing:-.005em;margin-bottom:calc(32px*var(--k))}
 h1{font-size:calc(108px*var(--k));line-height:.98;font-weight:800;letter-spacing:-.04em;color:var(--text)}
