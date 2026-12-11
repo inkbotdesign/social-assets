@@ -5,10 +5,10 @@
 body{background:#000;font-family:"Inter",sans-serif;font-feature-settings:"ss01","cv11"}
 .frame{--k:1;width:1080px;height:1920px;position:relative;overflow:hidden;background:var(--ink);color:#A3ACBB;--acc:#7AA7FF;--text:#F3F6FB;--line:rgba(255,255,255,.16)}
 .frame.blue{background:var(--blue);color:#DBE6FF;--acc:#A8C5FF;--text:#fff;--line:rgba(255,255,255,.28)}
-.grid{position:absolute;inset:0;--maj:color-mix(in oklab,var(--acc) 13%,transparent);--min:color-mix(in oklab,var(--acc) 5%,transparent);
-  background-image:linear-gradient(to right,var(--maj) 1px,transparent 1px),linear-gradient(to bottom,var(--maj) 1px,transparent 1px),linear-gradient(to right,var(--min) 1px,transparent 1px),linear-gradient(to bottom,var(--min) 1px,transparent 1px);
-  background-size:120px 120px,120px 120px,30px 30px,30px 30px;-webkit-mask-image:radial-gradient(ellipse at 50% 45%,#000 30%,transparent 80%)}
-.blue .grid{--maj:rgba(255,255,255,.11);--min:rgba(255,255,255,.045)}
+/* No grid (Dec 2026, matching inkbotdesign.com): dark frames get a faint, smooth pool of brand
+   blue (peak about 12%); blue frames stay flat. */
+.grid{position:absolute;inset:0;background:radial-gradient(85% 50% at 80% 22%,rgba(0,66,199,.12) 0%,rgba(0,66,199,.1) 15%,rgba(0,66,199,.075) 30%,rgba(0,66,199,.05) 45%,rgba(0,66,199,.028) 60%,rgba(0,66,199,.012) 75%,rgba(0,66,199,.004) 88%,transparent 100%)}
+.blue .grid{display:none}
 .brand{position:absolute;left:84px;top:300px;display:flex;align-items:center;gap:16px;color:var(--text);font-weight:800;letter-spacing:-.03em;font-size:30px}
 .brand img{height:32px}
 .stage{position:absolute;left:84px;right:84px;top:400px;bottom:490px;display:flex;flex-direction:column;justify-content:center}

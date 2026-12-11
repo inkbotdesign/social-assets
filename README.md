@@ -13,6 +13,19 @@ Standing guidance for the autopilot when it picks a source and writes a carousel
 - **Design for saves.** When a carousel carries a formula, a checklist, a price range or a diagnostic, add one short line to the caption just before the closing question saying why it is worth saving (for example "Worth saving before your next fee review.").
 - **One claim, one source.** Each carousel uses one guide. Numbers from third-party studies keep their source and any caveat the guide gives (for example "US benchmark" or "observational").
 
+## Visual style (Stuart, 11 Dec 2026: matches inkbotdesign.com's update)
+
+Every run that makes a carousel, story or other graphic follows this. The template (`carousel/`, `story/`) already applies the backgrounds; these rules are for the words and choices that go into specs, and for anything made outside the template.
+
+- **Backgrounds: no grids, graph paper, blueprint lines, textures or patterns.** Dark slides are flat ink #0A0A0A with a very faint, smooth pool of brand blue in one corner (the template adds it: it should read as almost-black with a hint of depth, never as a visible blue shape). Blue slides are flat brand blue #0042C7. Light slides are flat paper #F8F9FA.
+- **Covers alternate dark and blue** from one carousel to the next (see the scheduled task's COVER COLOUR rule); stories alternate day to day.
+- **Colour:** blue #0042C7, ink #0A0A0A, slate #334155, mist #E6F0FF, paper #F8F9FA; light blue #7AA7FF for accents on dark. Blue is an accent (one highlighted phrase in the headline, a line, a number), never a second background colour on the same slide, never a gradient between colours.
+- **Type:** Inter only. Headlines Inter 800, tight tracking, sentence case, 2 to 5 lines. One highlighted phrase per headline at most. Small labels in sentence case, never spaced-out capitals.
+- **Layout:** one idea per slide, left-aligned, plenty of empty space; content inside the central 1080 x 1080 square. Photos or screenshots (only where the scheduled task allows them) sit in rounded frames, never full-bleed behind text.
+- **Details:** "Inkbot Design" with the ID mark small in the footer; "1 / 7 →" swipe cue on covers; arrow icons only on the call-to-action slide.
+- **Words:** British English, plain, sentence case, no em dashes, no hype; facts only from the house rules ("300+ identity projects", "clients in 21 countries", "Google 4.9/5 from 87 reviews", the free audit "typically within two working days").
+- **Check before booking:** it should look like the website's header bands: calm, mostly black or blue, one accent, nothing patterned, readable on a phone at arm's length.
+
 ## Making a carousel
 
 ```bash
@@ -31,7 +44,7 @@ Local rendering (`node carousel/render.mjs specs/<slug>.json`) still works if Pl
 ## Format
 
 - 1080 x 1440 px (3:4). All content sits inside the central 1080 x 1080 square (180 px clear top and bottom, 84 px sides). The renderer measures every slide, shrinks the type down to 72% if needed, and fails if the content still doesn't fit.
-- Brand: Inter 800 headings with -0.04em tracking; blue #0042C7, ink #0A0A0A, slate #334155, paper #F8F9FA; blueprint grid; sentence-case labels; ID mark and "Inkbot Design" in the footer, plus "n / total" (the cover adds a small → swipe cue).
+- Brand: Inter 800 headings with -0.04em tracking; blue #0042C7, ink #0A0A0A, slate #334155, paper #F8F9FA; no grid or pattern (dark slides get a faint blue glow, light and blue slides are flat); sentence-case labels; ID mark and "Inkbot Design" in the footer, plus "n / total" (the cover adds a small → swipe cue).
 - Slide 1 is the cover: dark by default, or brand blue with `"cover": "blue"`. The last slide is the single blue band (call to action). The slides between are light.
 
 ## Spec
