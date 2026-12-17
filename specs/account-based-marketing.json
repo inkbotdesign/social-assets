@@ -1,0 +1,28 @@
+{
+ "slug": "account-based-marketing",
+ "url": "https://inkbotdesign.com/account-based-marketing/",
+ "cover": "dark",
+ "slides": [
+  {"type": "cover", "kicker": "Winning corporate clients", "title": "A £720,000 client doesn't justify [an open chequebook].", "lede": "In our worked example, four years of £180,000 fees supports a pursuit budget of £9,450. Here is the sum."},
+  {"type": "list", "kicker": "The worked example", "title": "How £720,000 becomes [a £9,450 ceiling]", "items": [
+   {"title": "Expected annual fees", "text": "£180,000."},
+   {"title": "Over four years", "text": "£720,000."},
+   {"title": "At a 35% contribution margin", "text": "£252,000."},
+   {"title": "At a 15% chance of winning", "text": "£37,800 expected contribution."},
+   {"title": "Spend up to 25% of that", "text": "£9,450 over 12 months."}
+  ]},
+  {"type": "stat", "kicker": "The honest number", "title": "Win probability [changes the whole sum]", "stat": "15%", "text": "It takes £252,000 of contribution down to £37,800. If partners won't put a number on it, the account isn't ready.", "source": "Hypothetical example, Inkbot Design guide"},
+  {"type": "list", "kicker": "Before you spend", "title": "Score every account [1 to 5] on four factors", "items": [
+   {"title": "Account attractiveness", "text": "What annual fees and tenure are realistic?"},
+   {"title": "Service-line opportunity", "text": "Can you sell more than one service?"},
+   {"title": "Competitive position", "text": "Why would they leave their current adviser?"},
+   {"title": "Relationship access", "text": "Is there a warm route in?"}
+  ]},
+  {"type": "compare", "kicker": "Our working rule", "title": "The score out of 20 [makes the decision]", "cards": [
+   {"label": "15 or more", "text": "Pursue it. One partner owns it, with a written ceiling."},
+   {"label": "12 to 14", "text": "Watchlist. Anything lower gets dropped, whoever nominated it."}
+  ]},
+  {"type": "point", "kicker": "The stop rule", "title": "Agree when to walk away [before you start]", "text": "Review every account at 90 days. Stop when there has been no committee meeting and the score has fallen below 12. Scores settle disputes, not seniority."},
+  {"type": "cta", "kicker": "The full guide", "title": "Fund the account, [not the campaign]", "lede": "The full scoring table, the spend ceiling and the partner rules. Read the full guide via the link in our bio.", "url": "inkbotdesign.com/links"}
+ ]
+}
