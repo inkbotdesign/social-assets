@@ -1,0 +1,23 @@
+{
+ "slug": "ai-design",
+ "url": "https://inkbotdesign.com/ai-design/",
+ "cover": "blue",
+ "slides": [
+  {"type": "cover", "kicker": "AI and your brand", "title": "Everyone thinks an AI logo [saves money].", "lede": "In our worked example, the staff time alone costs £1,200 before anyone has checked the mark can be owned."},
+  {"type": "stat", "kicker": "The worked example", "title": "The real cost is [staff time]", "stat": "£1,200", "text": "30 hours generating, refining and checking logo options at an assumed £40 an hour. Before subscriptions, a trade mark search, colour, type or guidelines.", "source": "Illustrative example, Inkbot Design guide"},
+  {"type": "compare", "kicker": "Two separate tests", "title": "Looking right and [being ownable] are not the same", "cards": [
+   {"label": "Copyright", "text": "Wholly computer-generated work remains uncertain under UK law."},
+   {"label": "Trade mark", "text": "The mark must be distinctive and not clash with earlier ones."}
+  ]},
+  {"type": "list", "kicker": "Where AI earns its keep", "title": "Use AI for [assets], not identity", "items": [
+   {"title": "Resizing approved assets", "text": "Well suited, with sampling."},
+   {"title": "Routine graphics inside guidelines", "text": "Suited."},
+   {"title": "Logo and colour exploration", "text": "Exploration only."},
+   {"title": "Primary corporate logo", "text": "An assistant at most."},
+   {"title": "Brand positioning", "text": "Human-led, owned by partners."}
+  ]},
+  {"type": "point", "kicker": "Client confidentiality", "title": "Client material in a public tool [has left your control]", "text": "UK GDPR and the Data Protection Act 2018 still apply. The FCA, ICAEW and the SRA have each said existing professional obligations continue when AI is used."},
+  {"type": "quote", "kicker": "Our view", "quote": "The cheapest logo is not the cheapest branding decision. A firm that has to rebrand twice has saved nothing.", "text": "Price the decision, not the file."},
+  {"type": "cta", "kicker": "The full guide", "title": "AI for assets. [Partners for identity.]", "lede": "Which design jobs suit AI, the UK legal risks and a simple rule for partners. Read the full guide via the link in our bio.", "url": "inkbotdesign.com/links"}
+ ]
+}
