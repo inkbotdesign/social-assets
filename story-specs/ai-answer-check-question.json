@@ -1,0 +1,10 @@
+{
+  "slug": "ai-answer-check-question",
+  "theme": "dark",
+  "question": "Have you checked what [AI search] says about your firm?",
+  "options": [
+    "Yes, recently",
+    "Once, a while ago",
+    "Never"
+  ]
+}

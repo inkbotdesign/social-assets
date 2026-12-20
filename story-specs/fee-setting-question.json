@@ -1,0 +1,10 @@
+{
+  "slug": "fee-setting-question",
+  "theme": "dark",
+  "question": "How does your firm [set fees] today?",
+  "options": [
+    "Cost plus a margin",
+    "The going market rate",
+    "Value to the client"
+  ]
+}

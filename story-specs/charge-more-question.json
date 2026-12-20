@@ -1,0 +1,10 @@
+{
+  "slug": "charge-more-question",
+  "theme": "blue",
+  "question": "What stops your firm [charging more] right now?",
+  "options": [
+    "Client pushback",
+    "Partner nerves",
+    "Thin proof"
+  ]
+}

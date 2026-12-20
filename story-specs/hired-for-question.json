@@ -1,0 +1,10 @@
+{
+  "slug": "hired-for-question",
+  "theme": "dark",
+  "question": "What do new clients [hire you for] first?",
+  "options": [
+    "A named partner",
+    "The firm's name",
+    "One specific service"
+  ]
+}
