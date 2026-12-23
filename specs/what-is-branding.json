@@ -1,0 +1,68 @@
+{
+ "slug": "what-is-branding",
+ "url": "https://inkbotdesign.com/what-is-branding/",
+ "cover": "dark",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "Winning work",
+   "title": "The pitch rarely wins it. Early favourites win [77%].",
+   "lede": "In a 2026 study of 993 UK and Irish buyers, 77% of pre-contact favourites went on to win the business."
+  },
+  {
+   "type": "stat",
+   "kicker": "Before the first call",
+   "title": "Most of the decision is made [before you speak]",
+   "stat": "55.6%",
+   "text": "of the buying journey was complete before buyers spoke to any seller. Branding is much of what happens in that stretch.",
+   "source": "6sense and MarketOne, 2026: 993 UK and Irish buyers"
+  },
+  {
+   "type": "point",
+   "kicker": "Why it happens",
+   "title": "Buyers can't test advice, so they [inspect the signals]",
+   "text": "Expertise cannot be inspected before purchase. Buyers judge your language, proof, partner profiles, visual consistency, reviews and what an AI assistant says about you."
+  },
+  {
+   "type": "chips",
+   "kicker": "Who is judging",
+   "title": "An average of [7.1 people] decide the purchase",
+   "chips": [
+    "Your website",
+    "Your proposals",
+    "Partner profiles",
+    "AI assistant answers"
+   ],
+   "note": "Even on a referral, **the other six have never met you**. They judge what they can find. Source: VML, 2026.",
+   "strong": true
+  },
+  {
+   "type": "compare",
+   "kicker": "Two firms, equal expertise",
+   "title": "The firm that is [easier to defend] wins",
+   "cards": [
+    {
+     "label": "Firm A",
+     "text": "\"A full-service firm for ambitious businesses.\""
+    },
+    {
+     "label": "Firm B",
+     "text": "Advises owner-managed manufacturers on succession and exit, with proof shown."
+    }
+   ]
+  },
+  {
+   "type": "point",
+   "kicker": "A two-minute test",
+   "title": "Could a rival paste your headline [unchanged]?",
+   "text": "Take your homepage headline and the opening slide of your last pitch deck. If a competitor could use either as it stands, you have found the first leak."
+  },
+  {
+   "type": "cta",
+   "kicker": "The full guide",
+   "title": "Branding is a buying decision before a design one.",
+   "lede": "What branding means for a firm that sells expertise, and what to fix first. Read the full guide via the link in our bio.",
+   "url": "inkbotdesign.com/links"
+  }
+ ]
+}
