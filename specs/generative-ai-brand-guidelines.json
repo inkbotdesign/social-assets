@@ -1,0 +1,61 @@
+{
+ "slug": "generative-ai-brand-guidelines",
+ "url": "https://inkbotdesign.com/generative-ai-brand-guidelines/",
+ "cover": "blue",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "AI and your brand",
+   "title": "A prompt library isn't an [AI policy].",
+   "lede": "52% of professional services respondents believed their organisation had no generative AI policy. A prompt library helps staff draft faster. It doesn't decide who signs anything off."
+  },
+  {
+   "type": "stat",
+   "kicker": "The rules lag",
+   "title": "Adoption is [outpacing the rules]",
+   "stat": "52%",
+   "text": "of professional services respondents believed their organisation had no generative AI policy, while AI use in marketing kept climbing.",
+   "source": "Thomson Reuters, Generative AI in Professional Services, 2025"
+  },
+  {
+   "type": "list",
+   "kicker": "Sort every use",
+   "title": "Tier by audience, [not by tool]",
+   "items": [
+    {"title": "Green: permitted", "text": "Grammar edits and internal summaries, no client data"},
+    {"title": "Amber: named approval", "text": "Proposals, articles, website copy and imagery"},
+    {"title": "Red: prohibited", "text": "Client data in public tools, invented testimonials"}
+   ]
+  },
+  {
+   "type": "point",
+   "kicker": "Who signs off",
+   "title": "One approver per asset, [never the author]",
+   "text": "A tender goes to the bid lead, an insight article to its named author-partner, imagery to the marketing lead. Joint approval means nobody owns the decision."
+  },
+  {
+   "type": "compare",
+   "kicker": "Senior partners",
+   "title": "Exemptions turn a policy into [a suggestion]",
+   "cards": [
+    {"label": "Blanket exemption", "text": "Partners whose names carry the brand publish unchecked"},
+    {"label": "Fast exception route", "text": "Sent to the managing partner, logged with a reason"}
+   ]
+  },
+  {
+   "type": "chips",
+   "kicker": "A worked example",
+   "title": "20 AI uses, sorted on [one page]",
+   "chips": ["9 green", "8 amber", "3 red"],
+   "note": "A 60-person advisory firm's admitted AI uses. The metric: **amber assets published without a named approver**. Target: zero.",
+   "strong": true
+  },
+  {
+   "type": "cta",
+   "kicker": "The full guide",
+   "title": "Write the policy before the next AI-made pitch deck.",
+   "lede": "Tiers, an approval matrix and disclosure wording for UK firms. Read the full guide via the link in our bio.",
+   "url": "inkbotdesign.com/links"
+  }
+ ]
+}
