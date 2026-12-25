@@ -1,0 +1,63 @@
+{
+ "slug": "brand-vs-branding",
+ "url": "https://inkbotdesign.com/brand-vs-branding/",
+ "cover": "dark",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "Brand vs branding",
+   "title": "Everyone thinks a dated logo is [the problem].",
+   "lede": "If three of these five signals sound familiar, the work you need is positioning, not design."
+  },
+  {
+   "type": "point",
+   "kicker": "Three different purchases",
+   "title": "Brand is the belief. Branding is [the work].",
+   "text": "Brand is what your market already believes about your firm. Branding is the effort to change that belief. Identity is how it looks and sounds."
+  },
+  {
+   "type": "list",
+   "kicker": "Positioning signals",
+   "title": "Count how many apply to [your firm]",
+   "items": [
+    {"title": "Partners disagree", "text": "Each describes the specialism differently when asked."},
+    {"title": "Tender losses", "text": "You win on relationships, lose on competitive tender."},
+    {"title": "Fee justification", "text": "Fee conversations end in discounting to close."},
+    {"title": "Swappable copy", "text": "Your website copy could sit on a rival's site."},
+    {"title": "Vague referrers", "text": "Referrers struggle to say what you are best at."}
+   ]
+  },
+  {
+   "type": "stat",
+   "kicker": "The threshold",
+   "title": "Three or more means [positioning], not design",
+   "stat": "3 of 5",
+   "text": "A redesign at that point repaints a building whose floor plan is wrong. A polished identity cannot repair weak positioning.",
+   "source": "Inkbot Design guide: Brand vs Branding"
+  },
+  {
+   "type": "compare",
+   "kicker": "Strategy or execution",
+   "title": "Two problems need [two different budgets]",
+   "cards": [
+    {"label": "Positioning problem", "text": "Prospects describe you vaguely, or differently by partner."},
+    {"label": "Execution problem", "text": "Clients describe you accurately. Your materials undersell it."}
+   ]
+  },
+  {
+   "type": "chips",
+   "kicker": "The order matters",
+   "title": "Buy it in [this sequence]",
+   "chips": ["Positioning first", "Identity second", "Rollout third"],
+   "note": "Buying identity first means **designing before you know what the design must say**.",
+   "strong": true
+  },
+  {
+   "type": "cta",
+   "kicker": "The full guide",
+   "title": "Brand vs branding: what to commission first",
+   "lede": "How to diagnose the problem, what each scope delivers, and a scenario table for UK firms. Read the full guide via the link in our bio.",
+   "url": "inkbotdesign.com/links"
+  }
+ ]
+}
