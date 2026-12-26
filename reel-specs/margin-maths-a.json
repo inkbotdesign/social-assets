@@ -1,0 +1,16 @@
+{
+ "slug": "margin-maths-a",
+ "format": "motion",
+ "scene": "margin",
+ "theme": "blue",
+ "audio": "clarity",
+ "source": "raise-accounting-fees",
+ "test": {
+  "pair": "margin-maths",
+  "version": "A",
+  "hook_style": "contrarian"
+ },
+ "hook": "Adding 25% [doesn't make] 25% margin.",
+ "payoff": "Divide by 0.75. [Don't multiply by 1.25].",
+ "caption": "Hypothetical example from our fee guide."
+}

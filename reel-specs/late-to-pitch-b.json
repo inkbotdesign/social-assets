@@ -1,0 +1,16 @@
+{
+ "slug": "late-to-pitch-b",
+ "format": "motion",
+ "scene": "journey",
+ "theme": "dark",
+ "audio": "momentum",
+ "source": "what-is-branding",
+ "test": {
+  "pair": "late-to-pitch",
+  "version": "B",
+  "hook_style": "number"
+ },
+ "hook": "By the first call, they're [55.6%] done.",
+ "payoff": "[77%] of early favourites go on to win.",
+ "caption": "6sense and MarketOne, 2026: 993 UK and Irish buyers."
+}

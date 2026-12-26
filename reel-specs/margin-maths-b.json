@@ -1,0 +1,16 @@
+{
+ "slug": "margin-maths-b",
+ "format": "motion",
+ "scene": "margin",
+ "theme": "blue",
+ "audio": "clarity",
+ "source": "raise-accounting-fees",
+ "test": {
+  "pair": "margin-maths",
+  "version": "B",
+  "hook_style": "number"
+ },
+ "hook": "Cost plus 25%? [You're £21.25 short].",
+ "payoff": "Divide by 0.75. [Don't multiply by 1.25].",
+ "caption": "Hypothetical example from our fee guide."
+}

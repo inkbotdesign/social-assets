@@ -1,0 +1,16 @@
+{
+ "slug": "ai-logo-hours-b",
+ "format": "motion",
+ "scene": "ailogo",
+ "theme": "blue",
+ "audio": "focus",
+ "source": "ai-design",
+ "test": {
+  "pair": "ai-logo-hours",
+  "version": "B",
+  "hook_style": "contrarian"
+ },
+ "hook": "Watch a [cheap logo] get expensive.",
+ "payoff": "And that's [before the trade mark search].",
+ "caption": "Worked example: 30 hours at an assumed £40 an hour."
+}

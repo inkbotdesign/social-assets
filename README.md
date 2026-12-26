@@ -95,6 +95,20 @@ The **Render reels** Action (`.github/workflows/render-reels.yml`) renders `reel
 - UK English, sentence case, no em dashes, facts from the post or the locked brand facts only.
 
 
+## Motion reels (from 26 Dec 2026, replaces the text reels above)
+
+The text reels above ran about 21 seconds and earned 192 views across 23 posts, so don't make more of them. A motion reel shows one idea happening on screen in about 9 seconds. Put `"format": "motion"` in a normal `reel-specs/<slug>.json`; the same Render reels Action picks it up.
+
+```json
+{ "slug": "homepage-swap-a", "format": "motion", "scene": "swap", "theme": "dark", "audio": "momentum", "source": "what-is-branding",
+  "test": {"pair": "homepage-swap", "version": "A", "hook_style": "number"},
+  "hook": "Four firms. [One homepage].", "payoff": "If a rival could paste it, [it positions nobody].", "caption": "Try it with your own homepage headline." }
+```
+
+- `scene`: swap, ailogo, seven, margin, journey, shortlist, tiers. Each scene draws one specific example (its numbers live in `reel/scenes.js`), so a new idea needs a new scene, not new words on an old one.
+- `hook` max 10 words, complete on the first frame. `payoff` max 11 words. `caption` max 14 words: the source, or a label saying it is an example.
+- A and B versions differ in the hook only: same scene, theme, music and Instagram caption, about a week apart, never back to back.
+
 ## Stories (question cards)
 
 Planable can't add Instagram poll or question stickers, so a story asks one question and people answer by replying to the story (replies arrive as DMs). One card a day, used on Instagram and Facebook stories.

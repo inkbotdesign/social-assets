@@ -1,0 +1,16 @@
+{
+ "slug": "buyer-search-b",
+ "format": "motion",
+ "scene": "shortlist",
+ "theme": "blue",
+ "audio": "focus",
+ "source": "what-is-branding",
+ "test": {
+  "pair": "buyer-search",
+  "version": "B",
+  "hook_style": "scenario"
+ },
+ "hook": "Your buyer reads [two homepages].",
+ "payoff": "Easier to choose. [Easier to defend].",
+ "caption": "Illustrative example. Both firms are equally good."
+}

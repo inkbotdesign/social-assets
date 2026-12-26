@@ -1,0 +1,16 @@
+{
+ "slug": "ai-red-three-b",
+ "format": "motion",
+ "scene": "tiers",
+ "theme": "dark",
+ "audio": "boardroom",
+ "source": "generative-ai-brand-guidelines",
+ "test": {
+  "pair": "ai-red-three",
+  "version": "B",
+  "hook_style": "scenario"
+ },
+ "hook": "One firm's AI use, [sorted in seconds].",
+ "payoff": "Client briefs. Made-up results. [AI team photos].",
+ "caption": "Example: 20 AI uses in a 60-person advisory firm."
+}

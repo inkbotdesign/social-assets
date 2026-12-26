@@ -23,6 +23,9 @@ const spec = JSON.parse(fs.readFileSync(specPath, 'utf8'));
 const outDir = process.argv[3] || path.join(here, '..', 'reels', spec.slug);
 fs.mkdirSync(outDir, { recursive: true });
 
+// Motion reels (one animated idea, 7-12s) have their own renderer.
+if (spec.format === 'motion') { const { renderMotion } = await import('./motion.mjs'); await renderMotion(spec, outDir); process.exit(0); }
+
 const W = 1080, H = 1920, FPS = 30;
 const fail = (m, code = 2) => { console.error(m); process.exit(code); };
 const words = (s = '') => s.replace(/[\[\]*]/g, '').trim().split(/\s+/).filter(Boolean).length;

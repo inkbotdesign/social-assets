@@ -1,0 +1,16 @@
+{
+ "slug": "buyer-search-a",
+ "format": "motion",
+ "scene": "shortlist",
+ "theme": "blue",
+ "audio": "focus",
+ "source": "what-is-branding",
+ "test": {
+  "pair": "buyer-search",
+  "version": "A",
+  "hook_style": "contrarian"
+ },
+ "hook": "Same expertise. [One gets the call].",
+ "payoff": "Easier to choose. [Easier to defend].",
+ "caption": "Illustrative example. Both firms are equally good."
+}

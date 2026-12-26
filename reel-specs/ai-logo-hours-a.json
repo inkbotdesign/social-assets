@@ -1,0 +1,16 @@
+{
+ "slug": "ai-logo-hours-a",
+ "format": "motion",
+ "scene": "ailogo",
+ "theme": "blue",
+ "audio": "focus",
+ "source": "ai-design",
+ "test": {
+  "pair": "ai-logo-hours",
+  "version": "A",
+  "hook_style": "number"
+ },
+ "hook": "This \"free\" AI logo cost [£1,200].",
+ "payoff": "And that's [before the trade mark search].",
+ "caption": "Worked example: 30 hours at an assumed £40 an hour."
+}

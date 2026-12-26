@@ -1,0 +1,13 @@
+/* Motion reels. Text and scene stay inside the safe zone (y 300-1460, x 84-930). */
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#000;font-family:"Inter",sans-serif}
+.frame{width:1080px;height:1920px;position:relative;overflow:hidden;background:#0A0A0A;color:#fff;--acc:#7AA7FF;--soft:rgba(255,255,255,.14);--dim:#A3ACBB}
+.frame.blue{background:#0042C7;--acc:#A8C5FF;--soft:rgba(255,255,255,.2);--dim:#DBE6FF}
+.glow{position:absolute;inset:0;background:radial-gradient(85% 50% at 80% 22%,rgba(0,66,199,.12),transparent 100%)}.blue .glow{display:none}
+.brand{position:absolute;left:84px;top:200px;display:flex;align-items:center;gap:16px;font-weight:800;letter-spacing:-.03em;font-size:30px}.brand img{height:32px}
+.head{position:absolute;left:84px;width:846px;top:300px;height:340px;font-size:98px;line-height:1.02;font-weight:800;letter-spacing:-.045em}
+.head b{color:var(--acc);font-weight:800}
+.stage{position:absolute;left:84px;width:846px;top:690px;height:650px}
+.cap{position:absolute;left:84px;width:846px;top:1386px;font-size:31px;line-height:1.25;font-weight:500;color:var(--dim)}
+.abs{position:absolute}.card{position:absolute;background:#F8F9FA;color:#0A0A0A;border-radius:28px;overflow:hidden}
+.big{font-weight:800;letter-spacing:-.045em}.num{font-variant-numeric:tabular-nums}

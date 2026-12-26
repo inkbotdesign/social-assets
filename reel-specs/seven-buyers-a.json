@@ -1,0 +1,16 @@
+{
+ "slug": "seven-buyers-a",
+ "format": "motion",
+ "scene": "seven",
+ "theme": "dark",
+ "audio": "boardroom",
+ "source": "what-is-branding",
+ "test": {
+  "pair": "seven-buyers",
+  "version": "A",
+  "hook_style": "number"
+ },
+ "hook": "One of them knows you. [Six don't].",
+ "payoff": "The other six judge [what they can find].",
+ "caption": "An average of 7.1 people decide. Source: VML, 2026."
+}
