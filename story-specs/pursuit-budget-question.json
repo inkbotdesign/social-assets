@@ -1,0 +1,10 @@
+{
+  "slug": "pursuit-budget-question",
+  "theme": "dark",
+  "question": "Does your firm [set a budget] for chasing one big client?",
+  "options": [
+    "Yes, in writing",
+    "Roughly, in our heads",
+    "Never"
+  ]
+}

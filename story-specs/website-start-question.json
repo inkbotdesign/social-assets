@@ -1,0 +1,10 @@
+{
+  "slug": "website-start-question",
+  "theme": "blue",
+  "question": "When your website was last rebuilt, what did partners [agree on first]?",
+  "options": [
+    "Who the firm is for",
+    "The look and feel",
+    "Nothing, honestly"
+  ]
+}

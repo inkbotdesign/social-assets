@@ -1,0 +1,10 @@
+{
+  "slug": "ai-logo-question",
+  "theme": "blue",
+  "question": "Has anyone at your firm [tried an AI logo] yet?",
+  "options": [
+    "Yes, and we used it",
+    "Yes, then dropped it",
+    "Not yet"
+  ]
+}

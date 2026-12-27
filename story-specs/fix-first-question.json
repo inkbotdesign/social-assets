@@ -1,0 +1,10 @@
+{
+  "slug": "fix-first-question",
+  "theme": "dark",
+  "question": "If your firm rebranded tomorrow, what would [actually need fixing]?",
+  "options": [
+    "The logo",
+    "The positioning",
+    "Both"
+  ]
+}

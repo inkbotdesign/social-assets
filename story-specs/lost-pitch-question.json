@@ -1,0 +1,11 @@
+{
+  "slug": "lost-pitch-question",
+  "theme": "dark",
+  "kicker": "Quick question for partners",
+  "question": "When you lose a pitch, were you [ever really in the running]?",
+  "options": [
+    "Usually, yes",
+    "Sometimes",
+    "Hard to tell"
+  ]
+}

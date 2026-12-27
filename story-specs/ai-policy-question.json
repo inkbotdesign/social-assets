@@ -1,0 +1,10 @@
+{
+  "slug": "ai-policy-question",
+  "theme": "blue",
+  "question": "Does your firm have a [written AI policy] yet?",
+  "options": [
+    "Yes, and people follow it",
+    "Yes, on paper",
+    "Not yet"
+  ]
+}

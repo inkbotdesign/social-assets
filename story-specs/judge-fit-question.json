@@ -1,0 +1,10 @@
+{
+  "slug": "judge-fit-question",
+  "theme": "blue",
+  "question": "Could a buyer judge [your fit] without ever speaking to you?",
+  "options": [
+    "Easily",
+    "With some digging",
+    "Not a chance"
+  ]
+}
